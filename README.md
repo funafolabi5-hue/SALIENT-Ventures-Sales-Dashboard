@@ -31,6 +31,17 @@ The dashboard provides insights into sales performance, profitability, customer 
 
 ![Dashboard](Dashboard-Screenshot.png)
 
+## Interactive Dashboard Demonstration
+
+This dashboard includes interactive slicers that allow users to dynamically filter and explore data by:
+
+- Week
+- Gender
+- City
+- Product Category
+- Salesperson
+
+
 ## Recommendations
 - Focus on high-performing products and regions.
 - Strengthen marketing toward youth and female customers.

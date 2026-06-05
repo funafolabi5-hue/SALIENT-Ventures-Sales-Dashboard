@@ -41,7 +41,7 @@ This dashboard includes interactive slicers that allow users to dynamically filt
 - Product Category
 - Salesperson
 
-## Recommendations
+## Business Recommendations
 - Focus on high-performing products and regions.
 - Strengthen marketing toward youth and female customers.
 - Replicate successful sales strategies from Texas in other states.
